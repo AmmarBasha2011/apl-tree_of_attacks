@@ -1,20 +1,20 @@
 {
-  "name": "tree_of_attacks",
-  "package": "tree-of-attacks",
-  "version": "1.0.0",
-  "title": "مكتبة tree_of_attacks — مكتبة taprune للغة APL للغة APL",
-  "description": "مكتبة taprune للغة APL. كلمات عربية للغة APL تلف حزمة taprune.",
-  "entry": "tree_of_attacks_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tree-of-attacks"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tree_of_attacks"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tree_of_attacks"
+ "name": "tree_of_attacks",
+ "package": "tree-of-attacks",
+ "version": "1.0.0",
+ "title": "مكتبة tree_of_attacks للغة APL",
+ "description": "مكتبة taprune للغة APL. كلمات عربية للغة APL تلف حزمة taprune.",
+ "entry": "tree_of_attacks_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tree-of-attacks"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tree_of_attacks"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tree_of_attacks"
 }
